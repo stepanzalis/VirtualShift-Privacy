@@ -3,7 +3,7 @@ November 22 2025
 
 # Introduction
 
-At VirtualShift, we are committed to protecting your privacy. This Privacy Policy explains our practices regarding the collection, use, and protection of your information in relation to our iOS app. Currently, our app does not collect personal data or process payments.
+At VirtualShift, we are committed to protecting your privacy. This Privacy Policy explains our practices regarding the collection, use, and protection of your information in relation to our iOS / macOS app. Currently, our app does not collect personal data or process payments.
 <br>
 
 ## Information Collection and Use
